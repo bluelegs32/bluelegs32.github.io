@@ -1,0 +1,7 @@
+# The self-hosted finance app lives here but is NOT part of this public site.
+# It has its own git repo and belongs in a private one.
+finance/
+
+# Build artifacts from packaging that app — never publish these.
+finance-dashboard.tar.gz
+*.tar.gz
